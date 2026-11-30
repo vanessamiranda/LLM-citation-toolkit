@@ -823,5 +823,38 @@
    "cimb": 1,
    "boc": 0
   }
+ },
+ {
+  "date": "2026-11-30",
+  "engines": [
+   "claude"
+  ],
+  "grounded": [
+   "claude"
+  ],
+  "scores": {
+   "dbs": 89.33,
+   "ocbc": 79.78,
+   "hsbc": 64.11,
+   "uob": 53.56,
+   "bos": 49.11,
+   "scb": 36.14,
+   "cimb": 21.22,
+   "citi": 11.22,
+   "maybank": 0,
+   "boc": 0
+  },
+  "hits": {
+   "dbs": 9,
+   "ocbc": 8,
+   "hsbc": 5,
+   "uob": 7,
+   "bos": 5,
+   "scb": 4,
+   "cimb": 1,
+   "citi": 1,
+   "maybank": 0,
+   "boc": 0
+  }
  }
 ]

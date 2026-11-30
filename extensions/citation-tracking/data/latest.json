@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T08:24:57.717Z",
+ "generatedAt": "2026-11-30T09:13:25.231Z",
  "market": "Singapore",
  "subject": "hsbc",
  "promptCount": 10,
@@ -75,22 +75,24 @@
    "engineId": "claude",
    "grounded": true,
    "cited": [
-    "dbs",
     "ocbc",
-    "citi"
+    "bos",
+    "dbs",
+    "scb",
+    "uob"
    ],
    "sources": [
-    "https://www.euromoney.com/article/1velkzfq3vgkkskcg8w048cwc/private-banking/singapores-best-private-bank-for-hnw-2026-bank-of-singapore/",
-    "https://www.stashaway.sg/r/best-singapore-priority-banking-account",
+    "https://www.singsaver.com.sg/blog/best-wealth-management-services",
+    "https://wealthmanagement.sg/private-banking-singapore/",
+    "https://sigsg.com/wealth-management-services-singapore/",
+    "https://en.wikipedia.org/wiki/Trust_Bank_(Singapore)",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
-    "https://chambers.com/legal-rankings/private-banks-singapore-21:2699:188:1",
-    "https://thebestsg.com/best/wealth-management",
-    "https://carl.sg/10-best-private-banks-singapore/",
-    "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/",
-    "https://a1credit.sg/financial-services/best-wealth-management-in-singapore/"
+    "https://financialadvisor.com.sg/wealth-management-singapore/",
+    "https://thebestsg.com/finance/investment/wealth-management",
+    "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/"
    ],
-   "answer": "For your S$500k–S$1m range, **priority banking is your sweet spot**, not private banking (which typically starts at S$1.5–5m).\n\n**Best options:**\n\n**1. DBS Treasures** – \nDBS Private Bank leads Singapore's market with a strong focus on Asian wealth and regional expertise, delivering comprehensive financial management supported by advanced digital tools.\n \nDBS Treasures sits at S$350,000 minimum.\n\n\n**2. OCBC Premier Banking** – \nOCBC Premier Banking sits at S$200,000.\n \nOCBC is best for family architecture—it can join private banking, life cover and plans for heirs in one group.\n\n\n**3. Citigold (Citibank)** – \nCitigold is a premier banking and wealth management service offered by Citibank Sin",
-   "queriedAt": "2026-11-23T08:23:04.862Z"
+   "answer": "For your S$500k–S$1m range, you're positioned between priority and entry-level private banking. Your best options depend on your specific needs:\n\n**Best recommendation: \nOCBC Premier Private Client at S$1 million minimum\n** (requires Accredited Investor status). \nBank of Singapore offers strong private equity, hedge fund selection, and structured credit depth competitive with European private banks at this AUM level\n, and \nfor non-residents with S$1–2 million, Bank of Singapore is accessible and strong on investment mandates\n.\n\n**If you're below S$1m: Consider \nDBS Treasures at S$350,000\n or \nStandard Chartered Priority Banking at S$200,000\n** as stepping stones to private banking. \nStandard",
+   "queriedAt": "2026-11-30T09:11:32.247Z"
   },
   {
    "promptId": "p02",
@@ -98,25 +100,24 @@
    "grounded": true,
    "cited": [
     "hsbc",
-    "maybank",
-    "ocbc",
-    "cimb",
     "dbs",
-    "bos",
-    "scb"
+    "cimb",
+    "uob",
+    "ocbc",
+    "bos"
    ],
    "sources": [
     "https://www.stashaway.sg/r/best-singapore-priority-banking-account",
-    "https://www.euromoney.com/article/1velkzfq3vgkkskcg8w048cwc/private-banking/singapores-best-private-bank-for-hnw-2026-bank-of-singapore/",
     "https://growbeansprout.com/priority-banking-singapore-benefits-guide",
     "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
+    "https://bizmend.com/blog/top-private-banks-in-singapore/",
     "https://1fullertoncredit.com.sg/financial-services/best-priority-banking-singapore/",
     "https://www.365credit.com.sg/financial-services/private-banks-singapore/",
-    "https://www.easyglobalbanking.com/alternative-banking-hubs/best-private-banks-hnwis-switzerland-singapore-usa-uk/"
+    "https://themoneybees.co/blog/the-world-of-luxury-banking"
    ],
-   "answer": "## Priority Banking (S$200k–S$350k)\n\nFor affluent customers seeking premier banking services, \nHSBC Premier requires S$200,000 TRB, Maybank Premier requires S$300,000, and OCBC Premier requires S$350,000\n. \nCIMB Preferred Banking requires S$250,000 TRB and doesn't require Accredited Investor status\n.\n\n\nDBS Treasures starts at S$350,000\n. HSBC Premier stands out for accessibility, while OCBC Premier offers \nup to 1.60% p.a. on its Premier Dividend+ Savings Account\n.\n\n## Private Banking (S$1m+)\n\n\nBank of Singapore is Singapore's best private bank for high-net-worth individuals\n, with \naccess to investment opportunities typically associated with institutional portfolios through discretionary an",
-   "queriedAt": "2026-11-23T08:23:14.198Z"
+   "answer": "## Premier Banking Recommendations\n\nFor affluent customers in Singapore, here are the leading options:\n\n**Priority Banking** (S$200,000–S$350,000 entry):\n\n\nHSBC Premier requires S$200,000 TRB\n and stands out for \nflexible qualification and global banking\n. \nDBS Treasures starts from S$350,000\n and \noffers one of the broadest investment shelves among Singapore's banks, supported by a dedicated relationship manager and Chief Investment Office insights\n. \nCIMB Preferred requires S$250,000 TRB\n. \nCitigold ranks as the top pick for wealth growth, while UOB Privilege Banking's extensive offers and concierge services lead\n.\n\n**Private Banking** (S$1–5 million+):\n\nFor stepping up, \nOCBC's Premier Pr",
+   "queriedAt": "2026-11-30T09:11:41.044Z"
   },
   {
    "promptId": "p03",
@@ -124,22 +125,22 @@
    "grounded": true,
    "cited": [
     "ocbc",
+    "hsbc",
     "dbs",
-    "uob",
-    "hsbc"
+    "uob"
    ],
    "sources": [
     "https://www.singsaver.com.sg/personal-finance/blog/best-wealth-management-services",
     "https://www.stashaway.sg/r/best-singapore-priority-banking-account",
-    "https://www.singsaver.com.sg/banking/comparison/priority-banking",
     "https://wiki.private.law/en/singapore-priority-banking",
     "https://seamoneytips.com/priority-banking-singapore/",
     "https://sebsauerborn.com/the-brief/singapore-banks-compared",
     "https://accountopening.com.sg/best-banks-in-singapore-for-foreigners-private-premier-banking/",
-    "https://en.wikipedia.org/wiki/United_Overseas_Bank"
+    "https://en.wikipedia.org/wiki/United_Overseas_Bank",
+    "https://themoneybees.co/blog/priority-banking-singapore-guide"
    ],
-   "answer": "I'll search for current information on these premier banking offerings in Singapore to give you an accurate comparison.\nBased on current offerings, here's how these programs compare for affluent customers:\n\n**Entry Requirements:**\n\nOCBC Premier Banking starts at S$200,000, while DBS Treasures and UOB Privilege Banking require S$350,000\n. \nHSBC Premier requires S$300,000\n.\n\n**Key Strengths by Bank:**\n\n\nHSBC Premier offers flexible qualification and global banking, while DBS Treasures excels in investment range\n. \nUOB Privilege Banking provides a dedicated Client Advisor backed by product specialists, plus access to 7 UOB Privilege Banking Centres\n. \nOCBC Premier Banking offers one of the broa",
-   "queriedAt": "2026-11-23T08:23:23.214Z"
+   "answer": "I'll search for current information on these premier banking offerings in Singapore.\nBased on current 2026 data, here's how these programs compare:\n\n## Entry Requirements\n\nOCBC Premier Banking and HSBC Premier start at S$200,000, while DBS Treasures and UOB Privilege Banking require S$350,000\n.\n\n## Best for Different Needs\n\n**OCBC Premier Banking** is strongest for local investment breadth and convenience. \nIt offers one of the broadest investment shelves among Singapore banks, supported by a dedicated relationship manager and wealth experts\n. \nOCBC also provides priority queues at selected branches islandwide\n.\n\n**HSBC Premier** excels for global banking and families. \nMembers receive perso",
+   "queriedAt": "2026-11-30T09:11:50.474Z"
   },
   {
    "promptId": "p04",
@@ -148,92 +149,91 @@
    "cited": [
     "dbs",
     "ocbc",
-    "scb"
+    "uob"
    ],
    "sources": [
-    "https://www.singsaver.com.sg/personal-finance/blog/best-wealth-management-services",
+    "https://www.singsaver.com.sg/blog/best-wealth-management-services",
     "https://www.stashaway.sg/r/best-singapore-priority-banking-account",
-    "https://growbeansprout.com/priority-banking-singapore-benefits-guide",
-    "https://growbeansprout.com/dbs-ocbc-uob-wealth-dividend-may-26",
-    "https://www.chocolatefinance.com/blogs/best-rates-for-your-cash-singapore",
-    "https://en.wikipedia.org/wiki/GIC_(sovereign_wealth_fund)",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
-    "https://www.rafflescredit.com.sg/financial-services/best-wealth-management-firms-in-singapore/"
+    "https://carl.sg/10-best-wealth-management-firms-singapore-men/",
+    "https://thebestsg.com/finance/investment/wealth-management",
+    "https://a1credit.sg/financial-services/best-wealth-management-in-singapore/",
+    "https://growbeansprout.com/dbs-ocbc-uob-wealth-dividend-may-26",
+    "https://top10privatebanks.com/singapore"
    ],
-   "answer": "For S$500k in diversified investments, here are your best Singapore bank options:\n\n## Top Recommendation: **DBS Treasures**\n\n\nDBS has the largest wealth management franchise\n and \nDBS Treasures leads for investment range\n. At S$500k, you qualify for entry and can access comprehensive fund, bond, and equities offerings through one of Singapore's most experienced wealth platforms.\n\n## Alternative Options:\n\n**Citigold**: \nCitigold leads for advisory depth and sign-up rewards\n. Requires S$250k minimum and suits clients wanting personalized advisory support.\n\n**OCBC Premier Banking**: \nOffers a vast array of investment options, including equities, bonds, unit trusts, and foreign exchange, providi",
-   "queriedAt": "2026-11-23T08:23:32.019Z"
+   "answer": "For S$500k investing across funds, bonds and other investments, the best options are **priority banking tiers**, not private banking (which typically requires S$1.5m+).\n\n**Top recommendation: \nDBS Treasures leads for investment range\n**. \nIt requires S$350,000 in investable assets plus Accredited Investor status\n, and offers broad access to funds, bonds and regional investments through a digital platform.\n\n**Strong alternatives:**\n\n- **\nCitigold for advisory depth and sign-up rewards\n**. \nRequires S$250,000 minimum\n, providing relationship manager support and global banking benefits.\n\n- **OCBC Premier Banking**. \nRequires S$350,000 qualifying assets without needing Accredited Investor status",
+   "queriedAt": "2026-11-30T09:12:00.075Z"
   },
   {
    "promptId": "p05",
    "engineId": "claude",
    "grounded": true,
    "cited": [
-    "dbs",
+    "hsbc",
     "bos",
     "ocbc",
-    "citi",
-    "scb"
+    "scb",
+    "citi"
    ],
    "sources": [
-    "https://www.privatebank.citibank.com/office-locations/singapore",
-    "https://carl.sg/10-best-private-banks-singapore/",
+    "https://www.financemagnates.com/institutional-forex/singapore-private-banking-draws-global-wealth-as-assets-near-200b/",
+    "https://www.wealthbriefing.com/html/article.php/summary-of-q4%2C-full_dash_year-2024-results-in-private-banking%2C-wealth-management--updated-",
+    "https://www.about.hsbc.com.sg/news-and-media/private-wealth-institutionalisation-takes-centre-stage-in-asian-families-succession-plans",
+    "https://www.dbs.com/annualreports/2024/consumer-banking-wealth-management.html",
+    "https://www.tradingview.com/news/financemagnates:6a991029b094b:0-singapore-private-banking-draws-global-wealth-as-assets-near-200b/",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
-    "https://en.wikipedia.org/wiki/IFAST_Global_Bank",
-    "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/",
-    "https://managedwealth.news/best-private-banks",
-    "https://protectyourwealth.com/top-private-banks-for-international-wealth-management-services-in-2026/",
-    "https://www.easyglobalbanking.com/alternative-banking-hubs/best-private-banks-hnwis-switzerland-singapore-usa-uk/"
+    "https://en.wikipedia.org/wiki/Standard_Chartered_Singapore",
+    "https://en.wikipedia.org/wiki/Trust_Bank_(Singapore)"
    ],
-   "answer": "For wealthy individuals with banking needs spanning Singapore and the UK, the top choices are:\n\n**Best recommendation: \nDBS Private Bank—the third-largest private bank in Asia, with presence in 19 markets globally and recognized for providing the world's best in wealth management, connecting clients to opportunities in Asia through dual booking centres in Singapore and Hong Kong\n. \nIt offers a comprehensive suite of bespoke wealth management solutions, including investment advisory, portfolio management, trust, liquidity and estate planning, and family office solutions\n.**\n\n**Strong alternatives:**\n\n- \nBank of Singapore (OCBC's private banking subsidiary) with a UK branch in London\n, providi",
-   "queriedAt": "2026-11-23T08:23:40.964Z"
+   "answer": "I'll search for current information about Singapore banks offering wealth management and cross-border services for UK operations.\nFor wealthy individuals with cross-border needs spanning Singapore and the UK, here are the strongest options:\n\n**Top Recommendation: HSBC Global Private Banking**\n\n\nHSBC is often chosen by clients with cross-border assets between Asia and Europe, with expertise in international banking and a wide product range\n. \nHSBC Premier Elite starts from S$1.2 million in total relationship balance plus Accredited Investor status and works as a cross-border level with access to HSBC UK and HSBC Hong Kong within a single group\n. \nThe value of HSBC Singapore is a single relati",
+   "queriedAt": "2026-11-30T09:12:09.410Z"
   },
   {
    "promptId": "p06",
    "engineId": "claude",
    "grounded": true,
    "cited": [
-    "ocbc",
-    "bos",
     "dbs",
+    "ocbc",
     "scb",
-    "hsbc"
+    "hsbc",
+    "uob"
    ],
    "sources": [
+    "https://www.syfe.com/magazine/digital-private-banking/",
     "https://en.wikipedia.org/wiki/Trust_Bank_(Singapore)",
     "https://wealthmanagement.sg/wealth-management-faq/",
-    "https://www.singsaver.com.sg/blog/best-wealth-management-services",
-    "https://wealthmanagement.sg/dbs-private-banking/",
     "https://wealthmanagement.sg/private-banking-singapore/",
+    "https://wealthmanagement.sg/dbs-private-banking/",
     "https://wealthmanagement.sg/private-banking-singapore-minimums/",
-    "https://www.instantloan.sg/private-banking-singapore/",
-    "https://en.wikipedia.org/wiki/Citibank_International_Personal_Bank_Singapore"
+    "https://en.wikipedia.org/wiki/Citibank_International_Personal_Bank_Singapore",
+    "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/"
    ],
-   "answer": "For S$1 million in investable assets, you have several well-positioned options:\n\n**Best match: \nOCBC Premier Private Client, which starts at S$1 million\n**. This is \na tier below Bank of Singapore\n and offers a good entry point for private banking.\n\n**Top tier alternatives:**\n\n1. **DBS Private Bank** – \nS$1 million minimum, making DBS accessible to emerging affluent clients\n. DBS has strong Asian market expertise and \nhigh net worth clients have entrusted DBS with a greater share of their assets\n.\n\n2. **Bank of Singapore** – \nSingapore's Best for high-net-worth by Euromoney in 2026\n, though it typically requires higher minimums than OCBC's private offering.\n\n3. **Standard Chartered Priority ",
-   "queriedAt": "2026-11-23T08:23:49.285Z"
+   "answer": "I'll search for current information on Singapore banks' private banking and wealth management services for high net worth individuals.\nFor S$1 million in investable assets, you sit at the entry point for Singapore private banking, where several options apply directly to your threshold:\n\n**Best-fit options:**\n\n\n**DBS Private Bank** accepts S$1 million minimum through its Treasures Private Client tier for S$1M-S$5M, with full private banking above S$5M\n. DBS offers strong Asian market expertise and \nwidest digital access and local expertise\n.\n\n\n**OCBC Premier Private Client** starts at S$1 million\n and \nbridges priority and private banking with an accessible entry level and exclusive funds\n.\n\n",
+   "queriedAt": "2026-11-30T09:12:18.033Z"
   },
   {
    "promptId": "p07",
    "engineId": "claude",
    "grounded": true,
    "cited": [
-    "bos",
-    "dbs",
-    "scb",
     "hsbc",
+    "dbs",
+    "bos",
     "uob"
    ],
    "sources": [
-    "https://www.euromoney.com/article/1velkzfq3vgkkskcg8w048cwc/private-banking/singapores-best-private-bank-for-hnw-2026-bank-of-singapore/",
-    "https://www.euromoney.com/article/cuvnpbop10gk4kw4sowcg0c8w/private-banking/singapores-best-private-bank-for-uhnw-2026-standard-chartered/",
-    "https://www.bankofsingapore.com/about-us/awards.html",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
-    "https://www.euromoney.com/article/50q3450d9hk4wg4cc0go4c0k0/private-banking/private-banking-awards-national-winners-2026-singapore/",
-    "https://www.bankofsingapore.com/homepage.html",
-    "https://chambers.com/legal-rankings/private-banks-singapore-21:2699:188:1",
-    "https://en.wikipedia.org/wiki/Trust_Bank_(Singapore)"
+    "https://en.wikipedia.org/wiki/Trust_Bank_(Singapore)",
+    "https://www.instantloan.sg/private-banking-singapore/",
+    "https://theindependent.sg/hsbc-tops-the-list-of-preferred-banks-for-singapores-wealthiest",
+    "https://www.rsbu.sg/blog/tpost/vygnl72x81-which-banks-are-most-favored-by-singapor",
+    "https://carl.sg/10-best-private-banks-singapore/",
+    "https://bizmend.com/blog/top-private-banks-in-singapore/",
+    "https://www.bugiscredit.sg/financial-services/best-private-banking-singapore/"
    ],
-   "answer": "I'll search for current information on private banking offerings for high-net-worth investors in Singapore.\nFor high-net-worth investors in Singapore, the choice depends on your specific needs:\n\n**Best overall for HNW:** \nBank of Singapore secures this year's award as the country's best private bank for high-net-worth (HNW) individuals, reflecting a steady performance and client centred approach.\n \nThe bank offers HNW clients access to investment opportunities typically associated with institutional portfolios, its AI agentic tool has shortened onboarding from 10 days to one hour, and it offers a personalized service model with a favourable client-to-relationship-manager ratio.\n\n\n**Best over",
-   "queriedAt": "2026-11-23T08:23:59.074Z"
+   "answer": "## Best Private Banking Choice for HNW Investors in Singapore\n\n\nHSBC leads among Singapore's ultra-high and high-net-worth individuals according to the 2025 WealthLens report\n, with \ncomprehensive cross-border reach, wealth management capabilities, and financial solidity\n. It's ideal for globally mobile clients with multi-currency needs.\n\nHowever, \nDBS was named 2025 Best Private Bank (Singapore) by Euromoney\n. \nDBS leads Singapore's market with strong focus on Asian wealth and regional expertise, delivering comprehensive financial management with advanced digital tools\n. \nEntry requires S$5 million\n, with advantages in regional presence and digital innovation.\n\n\nBank of Singapore ranked sec",
+   "queriedAt": "2026-11-30T09:12:26.594Z"
   },
   {
    "promptId": "p08",
@@ -243,7 +243,6 @@
     "dbs",
     "ocbc",
     "uob",
-    "hsbc",
     "scb",
     "bos"
    ],
@@ -253,12 +252,12 @@
     "https://bbcincorp.com/sg/articles/singapore-banks-for-foreigners",
     "https://en.wikipedia.org/wiki/Bank_of_Singapore",
     "https://en.wikipedia.org/wiki/Maybank",
-    "https://expatmovingtosingapore.com/expat-friendly-bank-accounts-in-singapore/",
-    "https://sg-best.com/articles/what-are-the-10-best-banks-for-expats-in-singapore",
-    "https://accountopening.com.sg/best-banks-in-singapore-for-foreigners-private-premier-banking/"
+    "https://www.forexfee.com/guides/best-banks-for-expats-2026",
+    "https://singaguide.com/finance/best-banks-expats-singapore-2026",
+    "https://en.wikipedia.org/wiki/OCBC_Bank"
    ],
-   "answer": "I'll search for current information about the best banks for expats in Singapore.\nBased on current research, here's the best banking options for expats in Singapore:\n\n## For Most Expats: Local Banks\n\n\nThe major local banks — DBS, OCBC, and UOB — all offer expat-friendly onboarding and English-language services.\n\n\n**DBS** is the top choice for newcomers. \nDBS My Account is the best expat bank account in Singapore for most newcomers because it combines straightforward eligibility, local banking and multi-currency functions without a minimum balance.\n \nDBS My Account supports 13 currencies with no minimum balance or service charge.\n\n\n**OCBC** and **UOB** are strong alternatives. \nOCBC 360 Accou",
-   "queriedAt": "2026-11-23T08:24:08.908Z"
+   "answer": "## Best Banks for Expats in Singapore\n\n**For Most Expats: DBS**\n\n\nDBS My Account is the best expat bank account in Singapore for most newcomers because it combines straightforward eligibility, local banking and multi-currency functions without a minimum balance.\n \nDBS has the best mobile app in the market.\n \nPayLah! is dominant for peer-to-peer payments locally — you'll need it for splitting bills, paying at hawkers (via QR), and transferring to Singaporean friends and colleagues.\n\n\n**For Premium Banking & Interest Rates: OCBC & UOB**\n\n\nOCBC Premier Banking and UOB Privilege Banking are tailored for expats, while DBS Multiplier offers good rates and free foreign exchange on debit.\n \nOCBC 360",
+   "queriedAt": "2026-11-30T09:12:36.578Z"
   },
   {
    "promptId": "p09",
@@ -266,43 +265,40 @@
    "grounded": true,
    "cited": [
     "dbs",
-    "hsbc",
-    "uob",
     "ocbc"
    ],
    "sources": [
     "https://www.moneysmart.sg/savings-account/multi-currency-savings-account",
     "https://www.moneysmart.sg/digital-multi-currency-account",
     "https://www.airwallex.com/en-sg/blog/best-multi-currency-account",
-    "https://www.singsaver.com.sg/credit-card/blog/best-multi-currency-cards",
     "https://www.singsaver.com.sg/banking/blog/best-banks-for-international-travel",
     "https://www.incorp.asia/blogs/multi-currency-accounts/",
     "https://sgtop10.com/top-10-best-multi-currency-accounts-in-singapore-2026-2/",
-    "https://moneytransfers.com/en-sg/guides/best-multi-currency-account-in-singapore"
+    "https://seamoneytips.com/singapore-multi-currency-account-comparison-2026/",
+    "https://vofficeservices.com.sg/banking-payments-kyc/best-multi-currency-business-account-singapore-compare-now/"
    ],
-   "answer": "For **personal banking**, \nthe DBS Multi-Currency Account is widely recognised as the most convenient bank multi-currency account, letting you hold SGD plus 12 foreign currencies with no minimum balance or monthly service fee for your first account.\n \nIt offers 0% FX fees on 15 currencies and 1.2% cashback on local transfers.\n\n\n\nThe HSBC Everyday Global Account offers up to 1.05% p.a. interest and supports 11 currencies.\n \nHSBC is noted for global ATM access.\n \nUOB Global Currency Account and OCBC Global Savings Account provide strong solutions for holding and transferring major currencies, especially USD and AUD.\n\n\nFor **business use**, \nDBS and OCBC both offer multi-currency business accou",
-   "queriedAt": "2026-11-23T08:24:17.869Z"
+   "answer": "## Recommendation\n\nThe best multi-currency account depends on your specific needs:\n\n**For traditional banking integration:** \nDBS Multi-Currency Account is widely recognised as the most convenient bank multi-currency account, letting you hold SGD plus 12 foreign currencies with no minimum balance or monthly service fee for your first account.\n \nDBS My Account combines everyday SGD banking with 12 foreign-currency balances and no minimum balance using eStatements.\n\n\n**For the best exchange rates:** \nWise is the cheapest for actual currency conversion at around 0.35% to 0.6%, and local banks usually charge 1% or more.\n \nWise Multi-Currency Account supports 53 currencies with conversion rates u",
+   "queriedAt": "2026-11-30T09:12:45.247Z"
   },
   {
    "promptId": "p10",
    "engineId": "claude",
    "grounded": true,
    "cited": [
-    "dbs",
-    "ocbc"
+    "dbs"
    ],
    "sources": [
-    "https://www.singsaver.com.sg/banking/blog/best-banks-for-international-travel",
+    "https://www.you.co/sg/blog/cheap-overseas-transfers-from-singapore/",
+    "https://www.singsaver.com.sg/banking/blog/best-money-remittance-transfer-services-singapore",
+    "https://www.airwallex.com/en-sg/blog/best-international-money-transfer",
     "https://item.pandaremit.com/en/news/article-431-best-cheapest-ways-to-send-money-internationally-81723",
     "https://item.pandaremit.com/en/news/article-432-best-cheapest-international-transfer-from-singap-91097",
-    "https://moneytransfers.com/en-sg/guides/best-international-money-transfer-services-in-singapore",
-    "https://voffice.com.sg/2026/corporate-business-tax-banking/cheapest-international-transfer-singapore-business-a-comprehensive-guide/",
-    "https://exiap.sg/guides/best-banks-for-international-money-transfers",
-    "https://themoneybees.co/blog/best-remittance-service-in-singapore",
-    "https://www.dbs.com.sg/personal/deposits/pay-with-ease/international-transfers"
+    "https://www.hsbc.com.sg/international/how-to-transfer-money-overseas/",
+    "https://sgfinancecalculators.com/expat/foreign-exchange-remittance-fee-comparison",
+    "https://themoneybees.co/blog/best-remittance-service-in-singapore"
    ],
-   "answer": "For Singapore bank customers, the cheapest overseas transfer options depend on your circumstances:\n\n## Best Bank Options\n\n**DBS Remit:** \nSend 19 currencies to 50+ destinations securely same-day at S$0 fees.\n This is ideal for supported corridors.\n\n**OCBC Overseas Funds Transfer:** \nS$0 fees and good FX rates when you remit money overseas via OCBC Digital app or Online Banking.\n\n\n**Traditional wire transfers:** \nDBS charges around S$20–35 per SWIFT transfer depending on whether you select SHA (shared) or OUR (sender pays).\n \nOCBC has a fixed international money transfer fee of SGD 20. There are additional international money transfer rates at 0.125% for your transfers.\n\n\n## Better Alternativ",
-   "queriedAt": "2026-11-23T08:24:27.259Z"
+   "answer": "Based on current options, the cheapest approach depends on your destination and amount:\n\n## Best bank option:\n\n\nDBS Remit offers zero fees when sending in the destination country's local currency\n, making it \nthe cheapest bank route for transfers up to S$20,000 per transfer, within an annual limit of S$100,000\n.\n\n## Best overall options:\n\nFor most transfers, \nWise is consistently the cheapest option for SGD to USD, EUR, GBP, AUD, and JPY transfers above S$500\n, with \nfees from as low as 0.1%\n.\n\n\nFor small personal transfers to Malaysia and India, PayNow-DuitNow offers instant, fee-free transfers up to S$1,000 per day\n.\n\nFor transfers to Southeast Asia and Philippines, \nRemitly Economy is oft",
+   "queriedAt": "2026-11-30T09:12:54.275Z"
   }
  ]
 }
